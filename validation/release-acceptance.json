@@ -1,0 +1,96 @@
+{
+  "reviewed_utc": "2026-11-29T23:03:06.439428+00:00",
+  "scheduled_run": "2026-11-29",
+  "numerical_commit": "48345d887b4e38091c8755e885d33a12b5b7062e",
+  "prior_ci_url": "https://github.com/racostacme-come/transport-verification-lab/actions/runs/42921361324",
+  "prior_artifact_review": {
+    "commit": "48345d887b4e38091c8755e885d33a12b5b7062e",
+    "reviewed_utc": "2026-11-29T23:01:27.527138+00:00",
+    "manuscript": {
+      "zip_digest_verified": true,
+      "head_sha_verified": true,
+      "pages": 4,
+      "all_manifest_hashes_verified": true,
+      "visual_review_completed": true,
+      "visual_review": "All four final local Tectonic and four independent CI pdfLaTeX pages rendered and inspected; no clipping or unresolved references. Original phase-change synthesis."
+    },
+    "validation-windows-latest": {
+      "zip_digest_verified": true,
+      "head_sha_verified": true,
+      "refinement_cases_per_backend": 11,
+      "refinement_acceptance": {
+        "heat_temporal_order": true,
+        "heat_spatial_order": true,
+        "heat_algebraic": true,
+        "refined_stefan_front": true,
+        "conservative_cumulative_energy": true
+      },
+      "max_refinement_backend_temperature_difference_K": 5.684341886080802e-14,
+      "refined_max_relative_front_error": {
+        "enthalpy": 0.0021386240145647717,
+        "frozen": 0.015429542612244385
+      },
+      "python_passed": 445,
+      "native_ctests": 3,
+      "source_hashes_verified": true,
+      "comparison_cases": {
+        "uniform": 30,
+        "heat_cool_slab": 5,
+        "front_comparison": 4
+      },
+      "all_histories_reproduced": true,
+      "max_backend_temperature_difference_K": 1.1368683772161603e-13,
+      "max_conservative_scaled_cumulative_energy_defect": 1.6502738431821116e-13,
+      "max_scaled_equation_residual": 8.284075166072579e-14
+    },
+    "validation-ubuntu-latest": {
+      "zip_digest_verified": true,
+      "head_sha_verified": true,
+      "refinement_cases_per_backend": 11,
+      "refinement_acceptance": {
+        "heat_temporal_order": true,
+        "heat_spatial_order": true,
+        "heat_algebraic": true,
+        "refined_stefan_front": true,
+        "conservative_cumulative_energy": true
+      },
+      "max_refinement_backend_temperature_difference_K": 5.684341886080802e-14,
+      "refined_max_relative_front_error": {
+        "enthalpy": 0.0021386240145647717,
+        "frozen": 0.015429542612244385
+      },
+      "python_passed": 445,
+      "native_ctests": 3,
+      "source_hashes_verified": true,
+      "comparison_cases": {
+        "uniform": 30,
+        "heat_cool_slab": 5,
+        "front_comparison": 4
+      },
+      "all_histories_reproduced": true,
+      "max_backend_temperature_difference_K": 1.1368683772161603e-13,
+      "max_conservative_scaled_cumulative_energy_defect": 1.6502738431821116e-13,
+      "max_scaled_equation_residual": 8.284075166072579e-14
+    }
+  },
+  "local_python_passed": 445,
+  "local_native_ctests": 3,
+  "snapshot_hashes_across_suites": 598,
+  "publication_gate": "Pending candidate CI and merge; this report is not a release declaration.",
+  "visual_review": "Four unchanged committed PDF pages freshly rendered and inspected this run; independent CI PDF review from November 10 retained after digest recheck.",
+  "evidence_sha256": {
+    "validation/tests.json": "23158735d3476b943c27bd7b289a03346e5c952f72ea3fedb20a406529644a85",
+    "validation/native.json": "884c665adac9e6c44a64087bc2eec18d5b2e85285a8a983513c6a9fdedeebb0f",
+    "paper/build-report.json": "69dd97b603b52ea9a8adba8413ff243ebd8085ac14389745a33aeb1ff36beb95",
+    "paper/paper.pdf": "7fcb95cf8cea0ea449da0c9f4f1bd98bfc9930487a33d2c9105e90dc4393f78a",
+    "suite.json": "7537710aa0b6691ada86505c7f4452d4384e782e190f329f722a20c3f89242fa",
+    "tests/test_continuum.py": "15cfda277f522f49d868e5c69d8ba8432492d73e7db62a4f11f302e647a49958",
+    "tests/test_enthalpy_slab.py": "78b207cf5879c507379942e69763ca1edc460cf1e5d582095fad68f61a468685",
+    "tests/test_frozen_comparison.py": "cc901f809981d2fef81da804e2dec92830927f251b2139649106adb2273479bb",
+    "tests/test_independent.py": "9c40d50421ae7121f3eeb5a82439cd84f59ceefaed7759aaa13f45ddfc48817f",
+    "tests/test_integration.py": "227ad313d9fd29844d1abd03b06a0ab0c97fbb2e4c4b29a0f3a91089ee6659bd",
+    "tests/test_manuscript.py": "0e190f90c5fcae77ea1c880b94b527f15c9e635a1ba1b1a57a2533de1ff230f8",
+    "tests/test_phasechange.py": "917036c8a3a1e90a233c5d0e4408f51f4b2463f17aac2d80d4a352ae1202c79e",
+    "tests/test_phasechange_native.py": "b6d084619422f907ed27ea0e19c0d744e1695f169e2f971dce47b18ec8592009"
+  }
+}

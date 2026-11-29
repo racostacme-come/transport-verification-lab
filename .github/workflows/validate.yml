@@ -17,9 +17,17 @@ jobs:
           python-version: '3.12'
       - run: python suite.py verify
       - run: python suite.py install
-      - run: python suite.py test
       - run: python suite.py native
+      - run: python suite.py test
+      - run: python manuscript.py check-report
       - run: python suite.py experiment
+      - run: python -m phasechange --output validation/enthalpy-baseline.json
+      - run: python -m phasechange.slab_checks --output validation/enthalpy-slab.json
+      - run: python -m phasechange.native_checks --output validation/enthalpy-native.json
+      - run: python -m phasechange --study comparison --check-against results/enthalpy-comparison.json --output validation/comparison-python.json
+      - run: python -m phasechange --study comparison --backend native --check-against validation/comparison-python.json --output validation/comparison-native.json
+      - run: python -m phasechange.refinement --check-against results/enthalpy-refinement.json --output validation/refinement-python.json
+      - run: python -m phasechange.refinement --backend native --check-against validation/refinement-python.json --output validation/refinement-native.json
       - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
         if: always()
         with:
@@ -36,7 +44,9 @@ jobs:
           python-version: '3.12'
       - run: sudo apt-get update && sudo apt-get install -y texlive-latex-extra
       - run: python -m pip install pypdf
+      - run: python manuscript.py check-report
       - run: python suite.py paper --engine /usr/bin/pdflatex
+      - run: python manuscript.py check-report
       - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
         with:
           name: manuscript
