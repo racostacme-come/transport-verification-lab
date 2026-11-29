@@ -1,5 +1,10 @@
 # Transport enthalpy-conservation cycle
 
+November 29 recovery: [nine-gate acceptance audit](validation/release-acceptance.md)
+completed against the unchanged numerical baseline. Candidate CI and publication
+remain gated. The daily dates below are historical; contributions now occur every
+three days at 23:00 Europe/Paris, next December 2 if recovery is needed.
+
 Active study: When phase-change steps cross a melting interval, how do conservative enthalpy increments and a frozen apparent-heat-capacity approximation differ in energy balance, temperature and front accuracy?
 
 The requested November 3-4 break is excluded. Day 1 began in the November 5

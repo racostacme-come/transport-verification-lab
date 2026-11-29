@@ -17,7 +17,7 @@ Jacobian and solves the tridiagonal Newton system. Build it before running
 the full tests, then run `python -m phasechange.native_checks` for 36
 assembly/state cases and a connected heating/cooling trajectory. See the
 [native API](docs/enthalpy-native.md) and [day-3 evidence](validation/enthalpy-day3.md).
-The November 3-4 break shifts the seven-day target to November 11.
+The original November 11 target was missed. The [release acceptance audit](validation/release-acceptance.md) records the November 29 recovery review and publication gates.
 
 The shared CLI now compares conservative enthalpy and deliberately frozen
 apparent capacity on identical uniform, slab heating/cooling and coarse front
